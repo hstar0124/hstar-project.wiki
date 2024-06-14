@@ -26,16 +26,19 @@ https://www.boost.org/users/download/
     
     **[project]>[Libraries]>[include]>[boost_xxx]>[boost]**로 지정
     ```
-    
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/40fba315-7fbe-4954-bd4b-17cd2cda6c67/Untitled.png)
-    
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/3bb79cf4-a75d-4cb1-9e93-75a93d6e080b/Untitled.png)
+
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/2425c660-c74a-49c9-ad15-c82b77d97272)
+[boost 폴더]
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/f3ae46b4-decf-4949-b02a-fbb50fcf0779)
+[프로젝트 폴더]
     
 
 - 프로젝트 오른쪽 클릭 후 Property 에서 boost 폴더 위치 추가
     - [C/C++] > [General] > [Additinal Include Directories] 에 boost include
     
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/5b502913-9d5a-41c6-b3f1-88f8c61bf6bc/Untitled.png)
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/ead0511b-a22c-416f-a707-48a43fef03e0)
     
 
 ## 2. OpenSSL 세팅
@@ -46,14 +49,16 @@ https://www.boost.org/users/download/
     
     https://slproweb.com/products/Win32OpenSSL.html
     
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/a1e4a82f-96d8-46b0-a670-5cfbde7e8b07/Untitled.png)
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/36313cc6-c80d-4392-8cc4-7e67bbf39d58)
+
     
 
 - 경로 설정을 할 때 기존 위치 외에 다른 위치도 가능하다 경로를 잘 기억하자
     
     (나중에 환경 변수 지정 필요)
     
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/a9e41a52-56c8-4d35-ad17-b4b814bea619/Untitled.png)
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/6c877513-acec-456a-b110-c3ba590a977c)
+
     
 
 ### 2-2. 환경 변수 세팅
@@ -65,7 +70,8 @@ https://www.boost.org/users/download/
     변수 값 : C:\OpenSSL\bin\openssl.cfg (설치된 위치에 따라 다름)
     ```
     
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/bd6f9c0c-0fcf-4801-9e60-d457f9c8301a/Untitled.png)
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/82441bcf-79bc-4353-ac2d-32ac77136d81)
+
     
 
 - 시스템 변수 > Path > 편집
@@ -74,8 +80,8 @@ https://www.boost.org/users/download/
     C:\OpenSSL\bin (설치된 위치에 따라 다름)
     ```
     
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/6ea10d82-dd51-47ef-a023-2972d50c652c)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/854db755-302d-460c-a5e8-bb5f0f5ca7f2/Untitled.png)
 
 ### 2-3. Visual Studio 연동
 
@@ -85,21 +91,25 @@ https://www.boost.org/users/download/
     폴더 구조는 자유이나,
     나는 **[project] > [Libraries] > [include] > [boost_xxx] > [boost]** 로 지정함
     ```
-    
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/51afd871-1276-47ba-a396-68d0619161ea/Untitled.png)
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/aba2fb65-3ac2-420e-aa54-9ba26def3b7f)
+
     
 - lib 파일도 복사-붙여넣기
     
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/2bebd771-533f-4aa7-9d72-825bc2d9d9d1/Untitled.png)
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/cf771fb8-f670-4385-a4bf-ce2cae25fe3b)
+
     
 
 - openssl 세팅 추가
     
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/ba980953-bd7f-4552-b0fe-077769fb2ff3/Untitled.png)
-    
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/fe79d85e-d3a3-44f2-80e7-e0898a97a3be/Untitled.png)
-    
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9cfa7b8e-eb3d-4b9c-843d-458a5c534cf2/c2e64a8e-cff3-4da0-8045-4d220e852120/Untitled.png)
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/d7d76b33-d662-4697-b570-24a3f264b661)
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/4c4ca938-1831-48d9-b0c5-8ec273879d4c)
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/917eb388-87e0-44bd-bf79-bb4b87f5cacd)
+
     
 
 ## 3. 테스트
