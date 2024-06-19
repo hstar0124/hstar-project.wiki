@@ -200,3 +200,46 @@ int main(int argc, char** argv) {
 ```
 
 ![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/497659fd-dcc6-4d88-b2a2-a1cdc03ff6a6)
+
+
+# 추가 라이브러리
+
+hiredis는 C언어 기반으로 사용해야 하기 때문에 사용하기 난감할 때가 있다.
+그래서 C++로 포팅한 소스를 얹어서 사용하면 좋다. 크로스 플랫폼을 지원하는 것으로 크게 4가지가 있다. 
+
+- RedisCpp-hiredis
+-- RedisCpp-hiredis 디렉토리
+-- Linux, Windows 지원
+-- hiredis 필요
+-- redis_client
+-- redis_client 디렉토리
+-- 한 쌍의 .h/.cpp 로 구성.
+-- Linux, Windows 지원
+-- hiredis에 의존한다. 즉 꼭 필요하다.
+-- pipeline 지원.
+-- cluster까지 지원.
+-- connection pool 지원.
+-- Thread sage.
+-- Reconnect automatically
+-- 지원하지 않는 기능
+-- Support pub/sub and transaction.
+-- Support scan in an unsafe way.
+
+- r3c
+-- r3c 디렉토리에 Windows 지원으로 포팅했음.
+-- 이후 원본에서 변경이 있는 경우 직접 업데이트 해야 한다.
+-- 원본 https://github.com/eyjian/r3c
+-- C++11 지원 필요
+-- Redis 5.0 기능까지 지원
+-- Linux, Windows 지원
+-- hiredis 필요.
+-- .h/.cpp 두 개의 파일로 구성.
+-- 문서가 중국어로 되어 있음.
+
+- cpp_redis
+-- https://github.com/cpp-redis/cpp_redis
+-- C++11 필요.
+-- Linux, Windows 지원.
+-- pipeline, pub/sub 지원.
+-- (2016.10)현재 VS로는 DLL 만드는 솔루션만 제공(이것도 CMake 사용)
+-- static lib으로 사용하고 싶다면 따로 솔루션 파일을 만들어야 한다.
