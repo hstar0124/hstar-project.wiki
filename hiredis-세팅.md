@@ -47,3 +47,30 @@ endif()
     - CMAKE_INSTALL_PREFIX 는 나중에 프로젝트에 세팅할 `include`, `lib` 가 생성될 위치
 
 ![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/b6828537-6db7-4d2e-bcb2-aa66499ace4f)
+
+세팅한 이후 **Configure → Generate → Open Project** 순으로 실행한다.
+
+- Configure를 하게 되면 자신의 Visual Studio 컴파일러 버전을 선택한 후 **Finish**를 누른다.
+- Open Project 대신 build 폴더 내에 **`hiredis.sln`** 파일을 실행해도 된다.
+
+
+### 3. 빌드 환경 세팅
+
+- ALL_BUILD 프로젝트 속성
+Character Set은 유니코드로 변경한다.(최근 대부분은 세팅이 Unicode로 되어있음)
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/86253f50-50de-43dd-9562-5d38feab56bc)
+
+
+- hiredis 프로젝트 속성 및 다른 프로젝트 속성
+hiredis 프로젝트 및 다른 프로젝트는 유니코드인지와 MTd 인지 확인한다.
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/00d1f146-a212-49f9-870e-15226a1c7a17)
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/3d0a11d8-a7cb-474c-ad8d-e5b6209cbd47)
+
+
+모두 세팅이 끝났다면?
+
+- ALL_BUILD 를 Debug 버전과 Release 버전 각각 빌드한다.
+- INSTALL 를 Debug 버전과 Release 버전 각각 빌드한다.
