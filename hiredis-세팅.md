@@ -50,6 +50,8 @@ endif()
 
 세팅한 이후 **Configure → Generate → Open Project** 순으로 실행한다.
 
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/e2c92a4b-a8ce-4505-94f4-fd82f3b9893a)
+
 - Configure를 하게 되면 자신의 Visual Studio 컴파일러 버전을 선택한 후 **Finish**를 누른다.
 - Open Project 대신 build 폴더 내에 **`hiredis.sln`** 파일을 실행해도 된다.
 
@@ -74,3 +76,24 @@ hiredis 프로젝트 및 다른 프로젝트는 유니코드인지와 MTd 인지
 
 - ALL_BUILD 를 Debug 버전과 Release 버전 각각 빌드한다.
 - INSTALL 를 Debug 버전과 Release 버전 각각 빌드한다.
+
+### 4. 프로젝트에 적용
+
+세팅이 끝났으면 프로젝트에 적용만 남았다.
+CMake GUI에서 CMAKE_INSTALL_PREFIX에 세팅한 경로에 include, lib, share 폴더가 생겼을텐데,
+이 폴더를 우리가 적용할 프로젝트에 복사-붙여넣기 한다. 폴더경로는 각자 취향에 맞춰서 세팅한다.
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/c1ad2303-659a-4c69-9b10-4cbf08446686)
+
+복사-붙여넣기 한다음 프로젝트 프로젝트 속성에서 폴더를 알려준다.
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/102a9c6c-a971-4390-8297-791027f9b85e)
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/5bd68284-5746-402e-98ee-d0dd560bae03)
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/1b68ae86-48a1-4bc7-93fd-e45c24f2d0f0)
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/06bbfddf-022a-4815-81d7-b194c77afcf4)
+
+WS2_32.lib 는 추가하지 않으면 에러가 나기 때문에 추가해준다.(실제 경로에 없어도 명시만 해주면 알아서 에러가 사라진다)
+
