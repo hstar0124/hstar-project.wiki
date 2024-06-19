@@ -206,12 +206,14 @@ int main(int argc, char** argv) {
 
 hiredis는 C언어 기반으로 사용해야 하기 때문에 사용하기 난감할 때가 있다.
 그래서 C++로 포팅한 소스를 얹어서 사용하면 좋다. 크로스 플랫폼을 지원하는 것으로 크게 4가지가 있다. 
+편한걸로 사용하면 되는데, 나는 RedisClient를 활용하려고 한다.
 
 - RedisCpp-hiredis
   - RedisCpp-hiredis 디렉토리
   - Linux, Windows 지원
   - hiredis 필요
-  - redis_client
+
+- redis_client
   - redis_client 디렉토리
   - 한 쌍의 .h/.cpp 로 구성.
   - Linux, Windows 지원
@@ -243,3 +245,57 @@ hiredis는 C언어 기반으로 사용해야 하기 때문에 사용하기 난�
   - pipeline, pub/sub 지원.
   - (2016.10)현재 VS로는 DLL 만드는 솔루션만 제공(이것도 CMake 사용)
   - static lib으로 사용하고 싶다면 따로 솔루션 파일을 만들어야 한다.
+
+# 세팅순서
+
+### 1. github에서 소스 다운
+
+github에서 hpp, cpp 파일을 다운 받는다.
+
+https://github.com/shawn246/redis_client
+
+
+### 2. 프로젝트에 복사-붙여넣기
+
+프로젝트에 붙여넣는다.
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/87b76041-3e83-4640-9efa-4ac29d673fd7)
+
+
+### 3. 연결 테스트
+
+```
+#include "RedisClient.hpp"
+
+int main()
+{
+    CRedisClient redisCli;
+    if (!redisCli.Initialize("127.0.0.1", 6379, 2, 10))
+    {
+        std::cout << "connect to redis failed" << std::endl;
+        return -1;
+    }
+
+
+
+    redisCli.Set("key:test", "value test");
+
+
+    std::string strKey = "key:test";
+    std::string strVal;
+    if (redisCli.Get(strKey, &strVal) == RC_SUCCESS)
+    {
+        std::cout << "key_1 has value " << strVal << std::endl;
+        return 0;
+    }
+    else
+    {
+        std::cout << "request failed" << std::endl;
+        return -1;
+    }
+    
+}
+```
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/b8302958-1465-4c5d-9eff-1136eb35621a)
+
