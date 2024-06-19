@@ -37,3 +37,13 @@ endif()
 
 ![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/c4ac84ae-29e2-4287-9bca-d14f064a258e)
 
+
+이후에 CMake GUI를 실행하여, 각각 입력해야하는 곳을 채워준다.
+
+- Where is the source code : 압축해제한 후 `CMakeLists.txt` 가 있는 경로
+- Where is build the binaries : Solution 파일을 생성할 경로
+- 추가적으로 확인할 것
+    - BUILD_SHARED_LIBS 체크는 해제한다.
+    - CMAKE_INSTALL_PREFIX 는 나중에 프로젝트에 세팅할 `include`, `lib` 가 생성될 위치
+
+![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/b6828537-6db7-4d2e-bcb2-aa66499ace4f)
