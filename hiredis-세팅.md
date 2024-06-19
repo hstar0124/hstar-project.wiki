@@ -21,7 +21,7 @@ hiredis 세팅을 알아보자.
 CMakeLists.txt 파일 수정이 필요하다.
 CMakeLists 파일을 열어 이 코드를 추가한다.
 
-`
+```
 if(MSVC)
     # Visual Studio-specific settings
     set(CMAKE_C_FLAGS_DEBUG "${CMAKE_C_FLAGS_DEBUG} /MTd")
@@ -31,7 +31,7 @@ if(MSVC)
     set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} /D_UNICODE")
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} /D_UNICODE")
 endif()
-`
+```
 
 ![image](https://github.com/hstar0124/cpp-boost-chat/assets/57317290/6b94c5af-8da7-4bc1-b0e2-02a7085c474a)
 
