@@ -1,3 +1,6 @@
+```
+
+
 USE hstar;
 
 -- 유저 테이블 드롭 후 생성
@@ -47,3 +50,6 @@ CREATE TABLE `friendships` (
 ) ENGINE = InnoDB
 DEFAULT CHARACTER SET = utf8mb4
 COMMENT = '친구 관계 테이블';
+```
+
+
