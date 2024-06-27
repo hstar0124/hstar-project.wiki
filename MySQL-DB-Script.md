@@ -1,16 +1,15 @@
 ```
-
 USE hstar;
 
 -- 유저 테이블 드롭 후 생성
 DROP TABLE IF EXISTS `user`;
 CREATE TABLE `user` (
   `id`          BIGINT        NOT NULL AUTO_INCREMENT COMMENT '유저 식별키',
-  `userId`      VARCHAR(100)  NULL                    COMMENT '유저 아이디',
+  `user_id`      VARCHAR(100)  NULL                    COMMENT '유저 아이디',
   `password`    VARCHAR(255)  NULL                    COMMENT '유저 패스워드',
-  `userName`    VARCHAR(100)  NULL                    COMMENT '유저 이름',
+  `username`    VARCHAR(100)  NULL                    COMMENT '유저 이름',
   `email`       VARCHAR(255)  NULL                    COMMENT '유저 이메일',
-  `isAlive`     VARCHAR(1)    NULL                    COMMENT '유저 삭제 유무',
+  `is_alive`     VARCHAR(1)    NULL                    COMMENT '유저 삭제 유무',
   
   PRIMARY KEY (`id`)
 ) ENGINE = InnoDB
@@ -49,6 +48,7 @@ CREATE TABLE `friendships` (
 ) ENGINE = InnoDB
 DEFAULT CHARACTER SET = utf8mb4
 COMMENT = '친구 관계 테이블';
+
 
 
 ```
