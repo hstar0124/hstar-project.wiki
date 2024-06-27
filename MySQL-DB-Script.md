@@ -1,7 +1,6 @@
 ```
 
-
-USE hstar;USE hstar;
+USE hstar;
 
 -- 유저 테이블 드롭 후 생성
 DROP TABLE IF EXISTS `user`;
